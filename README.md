@@ -2,7 +2,7 @@
 
 Spatial analysis of 30-meter riparian **Permanent Preservation Areas (Áreas de Preservação Permanente — APP)** along municipal boundary watercourses and directly connected tributary segments in **São João de Meriti**, Rio de Janeiro State, Brazil, aligned with the **Brazilian Forest Code (Federal Law No. 12,651/2012)**.
 
-![Boundary APP Buffer Map - São João de Meriti](maps/map_boundary_app_sjm.png)
+![Boundary APP Buffer Map - São João de Meriti](map_boundary_app_sjm.png)
 
 ## Key Results
 
